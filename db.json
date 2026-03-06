@@ -1,0 +1,81 @@
+{
+  "recipes": [
+    {
+      "id": "1",
+      "title": "Pâtes carbonara",
+      "description": "Les vraies pâtes à la romaine",
+      "ingredients": [
+        "spaghetti",
+        "œufs",
+        "pecorino",
+        "guanciale",
+        "poivre"
+      ],
+      "steps": [
+        "Faire revenir le guanciale",
+        "Battre les œufs avec le fromage",
+        "Mélanger le tout hors du feu"
+      ],
+      "prepTime": 20,
+      "category": "plat"
+    },
+    {
+      "id": "2",
+      "title": "Salade César",
+      "description": "Une salade fraîche et savoureuse.",
+      "ingredients": [
+        "laitue",
+        "poulet",
+        "parmesan",
+        "croûtons",
+        "sauce César"
+      ],
+      "steps": [
+        "Griller le poulet",
+        "Laver la laitue",
+        "Mélanger tous les ingrédients"
+      ],
+      "prepTime": 20,
+      "category": "entrée"
+    },
+    {
+      "id": "2274",
+      "title": "Charmoute",
+      "description": "plat composé de la boule de mil ou fufu et d'une sauce Charmoute(viande séchée) originaire du Tchad ",
+      "ingredients": [
+        "300 g de viande (bœuf) ou poisson séché",
+        "2 tomates fraîches (ou tomate concentrée)",
+        "1 oignon",
+        "2 gousses d’ail",
+        "1 petit morceau de gingembre",
+        "1 piment (facultatif)",
+        "2 cuillères d’huile",
+        "Sel ou cube d’assaisonnement",
+        "1 à 2 verres d’eau",
+        "Gombo séché ou frais(facultatif)"
+      ],
+      "steps": [
+        "Préparer la viande ou le poisson",
+        "Couper la viande en petits morceaux.",
+        "La faire cuire dans une casserole avec un peu d’eau et du sel jusqu’à ce qu’elle devienne tendre.",
+        "Réserver le bouillon.",
+        "Préparer la base de la sauce",
+        "Écraser ou mixer l’oignon, l’ail, le gingembre et le piment.",
+        "Faire chauffer l’huile dans une marmite.",
+        "Faire revenir ce mélange pendant quelques minutes.",
+        "Ajouter les tomates",
+        "Ajouter les tomates écrasées ou la tomate concentrée.",
+        "Laisser cuire environ 5 à 10 minutes pour que la sauce prenne du goût.",
+        "Ajouter la viande",
+        "Mettre la viande et un peu de bouillon.",
+        "Ajouter le gombo si tu veux une sauce plus épaisse.",
+        "Laisser mijoter",
+        "Laisser cuire 15 à 20 minutes à feu moyen.",
+        "Ajuster le sel et le piment."
+      ],
+      "prepTime": 85,
+      "category": "plat"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
